@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-02-10T10:27:54.056464",
+  "location_filters": {
+    "country": "Colombia",
+    "region": "Medellin",
+    "channel": "Supermarket",
+    "cooler_type": "G3-19 \nImbera"
+  },
+  "objective_weights": {
+    "volume_weight": 33,
+    "revenue_weight": 33,
+    "profitability_weight": 34
+  },
+  "intelligent_assortment_enabled": false,
+  "cooler_specifications": {
+    "Cooler ID": 41010059,
+    "Cooler Model Name": "Enfriadores FRIOMIX G3-19",
+    "Cooler Type": "G3-19 \nImbera",
+    "Number of Doors": 1,
+    "Number of Shelves": 5,
+    "Traffic Direction": "Right",
+    "SS-Facings per Shelves": 9.0204081633,
+    "MS-Facings per Shelves": 5.9090909091,
+    "Max Width External Single Door  (CM)": 75,
+    "Max Height External (CM)": 204.5,
+    "Frame Width/Height (CM)": 5,
+    "Base Heigt (CM)": 49.9,
+    "Shelf Depth (CM)": 55,
+    "MaxHeight (mm) (Internal dimension)": 1536,
+    "MaxWidth (mm) (Internal dimension)": 650,
+    "MaxDepth (mm) (Internal dimension)": 550,
+    "Volume (L: 1000 cubic cm) (Internal dimension)": 549,
+    "MaxHeight (mm) (External dimension)": 2045,
+    "MaxWidth (mm) (External dimension)": 750,
+    "MaxDepth (mm) (External dimension)": 715
+  },
+  "assortment_data": {
+    "total_skus": 42,
+    "skus": [
+      {
+        "SKU": "56521"
+      }
+    ]
+  },
+  "new_launch_mapping": [],
+  "merchandising_configuration": {
+    "brand_order": [
+      "SPRITE",
+      "FANTA",
+      "COCA-COLA"
+    ],
+    "pack_order": {
+      "VIDRIO RET": "Middle",
+      "PET": "Middle",
+      "REF PET": "Middle",
+      "LATA": "Middle",
+      "VIDRIO NR": "Middle"
+    },
+    "corporate_blocks": {
+      "category_Carbonatados": "None",
+      "brand_Carbonatados_SPRITE": "None",
+      "brand_Carbonatados_FANTA": "None",
+      "brand_Carbonatados_COCA-COLA": "None"
+    }
+  },
+  "planogram_stats": {
+    "grid_generated": true,
+    "total_positions": 42,
+    "filled_positions": 42
+  }
+}

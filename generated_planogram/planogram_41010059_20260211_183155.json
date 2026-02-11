@@ -1,0 +1,463 @@
+{
+  "cooler_id": 41010059,
+  "cooler_model": "Enfriadores FRIOMIX G3-19",
+  "generated_at": "2026-02-11T18:31:55.659808",
+  "dimensions": {
+    "width": 650,
+    "height": 1536,
+    "depth": 550
+  },
+  "shelves": [
+    {
+      "shelf_number": 1,
+      "products": [
+        {
+          "sku_id": "135754",
+          "brand": "COCA-COLA",
+          "flavour": "CAFE",
+          "pack_size": 235,
+          "x_position": 0,
+          "y_position": 0.0,
+          "width": 57,
+          "height": 110
+        },
+        {
+          "sku_id": "135754",
+          "brand": "COCA-COLA",
+          "flavour": "CAFE",
+          "pack_size": 235,
+          "x_position": 57,
+          "y_position": 0.0,
+          "width": 57,
+          "height": 110
+        },
+        {
+          "sku_id": "135767",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 330,
+          "x_position": 114,
+          "y_position": 0.0,
+          "width": 66.04,
+          "height": 116
+        },
+        {
+          "sku_id": "135768",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 235,
+          "x_position": 180.04000000000002,
+          "y_position": 0.0,
+          "width": 57,
+          "height": 110
+        },
+        {
+          "sku_id": "160029",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 330,
+          "x_position": 237.04000000000002,
+          "y_position": 0.0,
+          "width": 66.04,
+          "height": 116
+        },
+        {
+          "sku_id": "136258",
+          "brand": "COCA-COLA",
+          "flavour": "FRUTAS",
+          "pack_size": 269,
+          "x_position": 303.08000000000004,
+          "y_position": 0.0,
+          "width": 57,
+          "height": 124
+        },
+        {
+          "sku_id": "160741",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 235,
+          "x_position": 360.08000000000004,
+          "y_position": 0.0,
+          "width": 57,
+          "height": 110
+        },
+        {
+          "sku_id": "56629",
+          "brand": "FANTA",
+          "flavour": "NARANJA",
+          "pack_size": 235,
+          "x_position": 417.08000000000004,
+          "y_position": 0.0,
+          "width": 57,
+          "height": 110
+        },
+        {
+          "sku_id": "56630",
+          "brand": "FANTA",
+          "flavour": "ROJO",
+          "pack_size": 235,
+          "x_position": 474.08000000000004,
+          "y_position": 0.0,
+          "width": 57,
+          "height": 110
+        }
+      ],
+      "facings": 9
+    },
+    {
+      "shelf_number": 2,
+      "products": [
+        {
+          "sku_id": "135666",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 1250,
+          "x_position": 0,
+          "y_position": 307.2,
+          "width": 88.5,
+          "height": 301
+        },
+        {
+          "sku_id": "135759",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 600,
+          "x_position": 88.5,
+          "y_position": 307.2,
+          "width": 71,
+          "height": 235
+        },
+        {
+          "sku_id": "135760",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 400,
+          "x_position": 159.5,
+          "y_position": 307.2,
+          "width": 61.25,
+          "height": 214.38
+        },
+        {
+          "sku_id": "135761",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 250,
+          "x_position": 220.75,
+          "y_position": 307.2,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160040",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 600,
+          "x_position": 276.75,
+          "y_position": 307.2,
+          "width": 71,
+          "height": 235
+        },
+        {
+          "sku_id": "160200",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 250,
+          "x_position": 347.75,
+          "y_position": 307.2,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160318",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 400,
+          "x_position": 403.75,
+          "y_position": 307.2,
+          "width": 61.25,
+          "height": 214.38
+        },
+        {
+          "sku_id": "160204",
+          "brand": "SPRITE",
+          "flavour": "LIMA-LIMON",
+          "pack_size": 250,
+          "x_position": 465.0,
+          "y_position": 307.2,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160297",
+          "brand": "SPRITE",
+          "flavour": "LIMA-LIMON",
+          "pack_size": 400,
+          "x_position": 521.0,
+          "y_position": 307.2,
+          "width": 61.25,
+          "height": 214.38
+        }
+      ],
+      "facings": 9
+    },
+    {
+      "shelf_number": 3,
+      "products": [
+        {
+          "sku_id": "135666",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 1250,
+          "x_position": 0,
+          "y_position": 614.4,
+          "width": 88.5,
+          "height": 301
+        },
+        {
+          "sku_id": "135759",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 600,
+          "x_position": 88.5,
+          "y_position": 614.4,
+          "width": 71,
+          "height": 235
+        },
+        {
+          "sku_id": "135760",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 400,
+          "x_position": 159.5,
+          "y_position": 614.4,
+          "width": 61.25,
+          "height": 214.38
+        },
+        {
+          "sku_id": "135761",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 250,
+          "x_position": 220.75,
+          "y_position": 614.4,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160040",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 600,
+          "x_position": 276.75,
+          "y_position": 614.4,
+          "width": 71,
+          "height": 235
+        },
+        {
+          "sku_id": "160200",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 250,
+          "x_position": 347.75,
+          "y_position": 614.4,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160318",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 400,
+          "x_position": 403.75,
+          "y_position": 614.4,
+          "width": 61.25,
+          "height": 214.38
+        },
+        {
+          "sku_id": "160204",
+          "brand": "SPRITE",
+          "flavour": "LIMA-LIMON",
+          "pack_size": 250,
+          "x_position": 465.0,
+          "y_position": 614.4,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160297",
+          "brand": "SPRITE",
+          "flavour": "LIMA-LIMON",
+          "pack_size": 400,
+          "x_position": 521.0,
+          "y_position": 614.4,
+          "width": 61.25,
+          "height": 214.38
+        }
+      ],
+      "facings": 9
+    },
+    {
+      "shelf_number": 4,
+      "products": [
+        {
+          "sku_id": "135666",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 1250,
+          "x_position": 0,
+          "y_position": 921.5999999999999,
+          "width": 88.5,
+          "height": 301
+        },
+        {
+          "sku_id": "135759",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 600,
+          "x_position": 88.5,
+          "y_position": 921.5999999999999,
+          "width": 71,
+          "height": 235
+        },
+        {
+          "sku_id": "135760",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 400,
+          "x_position": 159.5,
+          "y_position": 921.5999999999999,
+          "width": 61.25,
+          "height": 214.38
+        },
+        {
+          "sku_id": "135761",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 250,
+          "x_position": 220.75,
+          "y_position": 921.5999999999999,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160040",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 600,
+          "x_position": 276.75,
+          "y_position": 921.5999999999999,
+          "width": 71,
+          "height": 235
+        },
+        {
+          "sku_id": "160200",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 250,
+          "x_position": 347.75,
+          "y_position": 921.5999999999999,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160318",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 400,
+          "x_position": 403.75,
+          "y_position": 921.5999999999999,
+          "width": 61.25,
+          "height": 214.38
+        },
+        {
+          "sku_id": "160204",
+          "brand": "SPRITE",
+          "flavour": "LIMA-LIMON",
+          "pack_size": 250,
+          "x_position": 465.0,
+          "y_position": 921.5999999999999,
+          "width": 56,
+          "height": 160
+        },
+        {
+          "sku_id": "160297",
+          "brand": "SPRITE",
+          "flavour": "LIMA-LIMON",
+          "pack_size": 400,
+          "x_position": 521.0,
+          "y_position": 921.5999999999999,
+          "width": 61.25,
+          "height": 214.38
+        }
+      ],
+      "facings": 9
+    },
+    {
+      "shelf_number": 5,
+      "products": [
+        {
+          "sku_id": "135662",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 3000,
+          "x_position": 0,
+          "y_position": 1228.8,
+          "width": 118,
+          "height": 339
+        },
+        {
+          "sku_id": "135663",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 2500,
+          "x_position": 118,
+          "y_position": 1228.8,
+          "width": 115,
+          "height": 339
+        },
+        {
+          "sku_id": "135664",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 1500,
+          "x_position": 233,
+          "y_position": 1228.8,
+          "width": 93.5,
+          "height": 322
+        },
+        {
+          "sku_id": "135665",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 2000,
+          "x_position": 326.5,
+          "y_position": 1228.8,
+          "width": 104,
+          "height": 340
+        },
+        {
+          "sku_id": "135695",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 1750,
+          "x_position": 430.5,
+          "y_position": 1228.8,
+          "width": 99.5,
+          "height": 332.5
+        },
+        {
+          "sku_id": "135755",
+          "brand": "COCA-COLA",
+          "flavour": "COLA",
+          "pack_size": 2500,
+          "x_position": 530.0,
+          "y_position": 1228.8,
+          "width": 115,
+          "height": 339
+        }
+      ],
+      "facings": 6
+    }
+  ],
+  "total_facings": 42
+}

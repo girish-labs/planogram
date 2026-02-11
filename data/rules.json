@@ -1,0 +1,70 @@
+{
+  "rules": [
+    {
+      "rule_id": 1,
+      "rule_name": "Brand Blocking",
+      "enabled": true,
+      "description": "Group products by brand together",
+      "parameters": {
+        "brand_order": ["COCA-COLA","SPRITE", "FANTA"]
+      }
+    },
+    {
+      "rule_id": 2,
+      "rule_name": "Pack Type Grouping",
+      "enabled": true,
+      "description": "Group products by pack type",
+      "parameters": {
+        "pack_types": ["VIDRIO RET", "PET", "LATA", "REF PET", "VIDRIO NR"]
+      }
+    },
+    {
+      "rule_id": 3,
+      "rule_name": "Shelf Assignment",
+      "enabled": true,
+      "description": "Assign specific products to specific shelves",
+      "parameters": {
+        "assignments": []
+      }
+    },
+    {
+      "rule_id": 4,
+      "rule_name": "Minimum Facings",
+      "enabled": true,
+      "description": "Ensure minimum facings per SKU",
+      "parameters": {
+        "min_facings": 1
+      }
+    },
+    {
+      "rule_id": 5,
+      "rule_name": "Brand Capacity",
+      "enabled": true,
+      "description": "45% to 55% of cooler capacity filled by COCA-COLA",
+      "parameters": {
+        "brand": "COCA-COLA",
+        "min_percentage": 45,
+        "max_percentage": 55
+      }
+    },
+    {
+      "rule_id": 6,
+      "rule_name": "Vertical Placement",
+      "enabled": true,
+      "description": "LATA on top shelf, heavy PET on bottom, medium PET on middle",
+      "parameters": {
+        "top_shelf": ["LATA"],
+        "middle_shelf": ["PET"],
+        "bottom_shelf": ["REF PET"],
+        "heavy_size_threshold": 1500
+      }
+    },
+    {
+      "rule_id": 7,
+      "rule_name": "TBD",
+      "enabled": true,
+      "description": "Describe rule here",
+      "parameters": {}
+      }
+  ]
+}

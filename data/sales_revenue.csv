@@ -1,0 +1,37 @@
+SKU ID,Category,Brand,Flavour,Pack Size (Vol),Pack Type,Width (mm),Height (mm),Depth (mm),Left to Rank,Top to Bottom,Sales Quantity,Price per Product ($),Revenue ($),Profit per Product ($),Must Have,Min Facing,Corporate Block,Positioning,Adjacency,New Launch
+135764,Carbonatados,COCA-COLA,COLA,237,VIDRIO RET,55.1,226,,1,,200,0.9,2000.9,0.3,Nice to Have,1,Horizontal,Top,Left,No
+120115,No Carbonatados,DEL VALLE,CITRUS / CITRICOS,237,VIDRIO RET,55.1,226,,4,,140,0.85,1400.85,0.28,Nice to Have,1,Horizontal,Top,Next to,No
+56704,Carbonatados,QUATRO,TORONJA,237,VIDRIO RET,55.1,226,,3,,130,0.85,1300.85,0.28,Nice to Have,1,Horizontal,Top,Next to,No
+135763,Carbonatados,COCA-COLA,COLA,350,VIDRIO RET,60.56,236,,1,,160,1.2,1601.2,0.4,Nice to Have,1,Horizontal,Eye Level,Left,No
+160170,Carbonatados,BRISA,LIMA-LIMON,280,PET,55.6,169,,2,,120,0.8,1200.8,0.25,Nice to Have,1,Horizontal,Top,Next to,No
+92736,Carbonatados,BRISA,LIMA-LIMON,600,PET,66.55,238.42,,2,,100,1.3,1001.3,0.4,Nice to Have,1,Horizontal,Eye Level,Next to,No
+160046,Carbonatados,BRISA,AGUA / AGUA MINERAL CON GAS,600,PET,66.55,238.42,,2,,80,1.4,801.4,0.45,Nice to Have,1,Horizontal,Eye Level,Next to,No
+160168,Aguas,BRISA,AGUA / AGUA MINERAL SIN GAS,280,PET,55.6,169,,2,,150,0.7,1500.7,0.2,Nice to Have,1,Horizontal,Top,Next to,No
+135761,Carbonatados,COCA-COLA,COLA,250,PET,56,160,,1,,170,1,1701,0.32,Nice to Have,1,Horizontal,Top,Left,No
+56705,Carbonatados,QUATRO,TORONJA,350,VIDRIO RET,60.2,236,,3,,110,1.2,1101.2,0.4,Nice to Have,1,Horizontal,Eye Level,Next to,No
+135760,Carbonatados,COCA-COLA,COLA,400,PET,61.25,214.38,,1,,150,1.4,1501.4,0.45,Nice to Have,1,Horizontal,Eye Level,Left,No
+135666,Carbonatados,COCA-COLA,COLA,1250,PET,88.5,301,,1,,90,3,903,1,Nice to Have,1,Horizontal,Bottom,Left,No
+120117,No Carbonatados,DEL VALLE,CITRUS / CITRICOS,400,PET,61.25,214.38,,4,,130,1.2,1301.2,0.38,Nice to Have,1,Horizontal,Eye Level,Next to,No
+135664,Carbonatados,COCA-COLA,COLA,1500,PET,93.5,322,,1,,90,3.5,903.5,1.2,Nice to Have,1,Horizontal,Bottom,Left,No
+135755,Carbonatados,COCA-COLA,COLA,2500,PET,115,339,,1,,60,5.5,605.5,1.8,Nice to Have,1,Horizontal,Bottom,Left,No
+160047,Aguas,BRISA,AGUA / AGUA MINERAL SIN GAS,600,PET,66.55,238.42,,2,,90,1.2,901.2,0.35,Nice to Have,1,Horizontal,Eye Level,Next to,No
+135746,Carbonatados,COCA-COLA,COLA,1000,VIDRIO RET,85.5,319,,1,,100,2.5,1002.5,0.8,Nice to Have,1,Horizontal,Bottom,Left,No
+135662,Carbonatados,COCA-COLA,COLA,3000,PET,118,339,,1,,50,6.5,506.5,2.2,Nice to Have,1,Horizontal,Bottom,Left,No
+135665,Carbonatados,COCA-COLA,COLA,2000,REF PET,104,340,,1,,70,4.5,704.5,1.5,Nice to Have,1,Horizontal,Bottom,Left,No
+56707,Carbonatados,QUATRO,TORONJA,1000,VIDRIO RET,85.5,319,,3,,80,2.5,802.5,0.8,Nice to Have,1,Horizontal,Bottom,Next to,No
+56521,Carbonatados,SPRITE,LIMA-LIMON,237,VIDRIO RET,55.1,226,,6,,150,0.9,1500.9,0.3,Nice to Have,1,Horizontal,Top,Next to,No
+160070,Carbonatados,SPRITE,LIMA-LIMON,350,VIDRIO RET,60.2,236,,6,,140,1.2,1401.2,0.4,Nice to Have,1,Horizontal,Eye Level,Next to,No
+92740,Aguas,BRISA,LIMA-LIMON,1500,PET,93.5,322,,2,,60,2.5,602.5,0.8,Nice to Have,1,Horizontal,Bottom,Next to,No
+56703,Carbonatados,QUATRO,TORONJA,250,PET,56,160,,3,,120,0.95,1200.95,0.3,Nice to Have,1,Horizontal,Top,Next to,No
+120118,No Carbonatados,DEL VALLE,CITRUS / CITRICOS,1500,PET,93.5,322,,4,,70,3,703,1,Nice to Have,1,Horizontal,Bottom,Next to,No
+56706,Carbonatados,QUATRO,TORONJA,400,PET,61.25,214.38,,3,,100,1.4,1001.4,0.45,Nice to Have,1,Horizontal,Eye Level,Next to,No
+56709,Carbonatados,QUATRO,TORONJA,1500,PET,93.5,322,,3,,70,3.5,703.5,1.2,Nice to Have,1,Horizontal,Bottom,Next to,No
+56547,Carbonatados,SPRITE,LIMA-LIMON,1000,VIDRIO RET,85.5,319,,6,,90,2.5,902.5,0.8,Nice to Have,1,Horizontal,Bottom,Next to,No
+120123,Carbonatados,DEL VALLE,CITRUS / CITRICOS,2000,REF PET,104,340,,4,,60,4,604,1.3,Nice to Have,1,Horizontal,Bottom,Next to,No
+56710,Carbonatados,QUATRO,TORONJA,2000,REF PET,104,340,,3,,60,4.5,604.5,1.5,Nice to Have,1,Horizontal,Bottom,Next to,No
+56591,Carbonatados,SPRITE,LIMA-LIMON,2000,REF PET,104,340,,6,,70,4.5,704.5,1.5,Nice to Have,1,Horizontal,Bottom,Next to,No
+56711,Carbonatados,QUATRO,TORONJA,3000,PET,118,382,,3,,50,6,506,2,Nice to Have,1,Horizontal,Bottom,Next to,No
+120119,No Carbonatados,DEL VALLE,CITRUS / CITRICOS,2500,PET,114.75,339,,4,,50,5,505,1.6,Nice to Have,1,Horizontal,Bottom,Next to,No
+160297,Carbonatados,SPRITE,LIMA-LIMON,400,PET,61.25,214.38,,6,,130,1.4,1301.4,0.45,Nice to Have,1,Horizontal,Eye Level,Next to,No
+160102,Carbonatados,SPRITE,LIMA-LIMON,1500,PET,93.5,322,,6,,80,3.5,803.5,1.2,Nice to Have,1,Horizontal,Bottom,Next to,No
+160124,Carbonatados,SPRITE,LIMA-LIMON,3000,PET,118,382,,6,,60,6,606,2,Nice to Have,1,Horizontal,Bottom,Next to,No
