@@ -61,6 +61,13 @@
     },
     {
       "rule_id": 7,
+      "rule_name": "Pack Size Alternation",
+      "enabled": true,
+      "description": "Alternate products by pack size (one after another)",
+      "parameters": {}
+    },
+    {
+      "rule_id": 8,
       "rule_name": "TBD",
       "enabled": true,
       "description": "Describe rule here",
